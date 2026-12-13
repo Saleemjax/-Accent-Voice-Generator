@@ -49,11 +49,17 @@ A professional Text-to-Speech (TTS) application built with Flask and `edge-tts`,
 
 ## Project Structure
 
-*   `app.py`: Main Flask application, handles routes and serves the UI.
-*   `tts_engine.py`: Core Text-to-Speech logic, including synthesis and caching.
-*   `voice_config.py`: Configuration for all available voices and their metadata.
+*   `app.py`: Flask routes, request validation, and background synthesis jobs.
+*   `templates/index.html`: Main Jinja page and semantic UI structure.
+*   `static/css/app.css`: Page-specific styling and responsive/accessibility details.
+*   `static/js/app.js`: Voice selection, previews, synthesis requests, and player behavior.
+*   `tts_engine.py`: Text-to-speech synthesis and audio caching.
+*   `voice_config.py`: Voice catalog and display metadata.
 *   `requirements.txt`: Python dependencies.
-*   `.gitignore`: Specifies intentionally untracked files to ignore.
+
+The active UI keeps page structure, styling, and browser behavior in separate
+files. This makes it easier to change the interface without editing backend
+routes and easier to review frontend changes in focused diffs.
 
 ## Contributing
 
